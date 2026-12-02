@@ -1,0 +1,26 @@
+# First Mention
+
+> First Mention is an answer engine optimization (AEO) agency. It helps businesses get described accurately, and recommended, when people ask ChatGPT, Perplexity, Gemini, Google AI Overviews, and other AI assistants who to choose.
+
+Customers increasingly ask an assistant instead of scanning a list of links. If the assistant does not mention a business, that customer never arrives. First Mention audits what those engines currently say and then improves the pages, structured data, and third-party citations they rely on.
+
+## Services
+
+- [AEO Audit](https://firstmention.example/#services): A review of how ChatGPT, Perplexity, Gemini, Google AI Overviews, and similar engines currently describe and rank the business against competitors, delivered as a written report with specific fixes. The first audit is free.
+- [AEO Optimization](https://firstmention.example/#services): Ongoing work on site content, structured data and schema, and third-party mentions and citations so answer engines recommend the business and describe it correctly.
+
+## How it works
+
+1. Request a free audit with a name, email, and website.
+2. Receive a report on how the leading assistants currently describe the business, and what to change.
+3. If the engagement continues, First Mention puts the fixes in place and keeps the public record current.
+
+## Contact
+
+- Email: FirstMention123@gmail.com
+- X: https://x.com/FirstMention123
+- Website: https://firstmention.example
+
+## Pages
+
+- [Home](https://firstmention.example/): The practice, services, process, frequently asked questions, and the free audit request.
